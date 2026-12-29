@@ -13,7 +13,8 @@ const orderSchema = new mongoose.Schema(
     amountInr: {
       type: Number,
       required: true,
-      default: 1,
+
+      //default: 1,
       // default: 99
     },
     customerName: { type: String, required: true, trim: true },

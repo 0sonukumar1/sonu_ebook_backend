@@ -13,7 +13,7 @@ const bookSchema = new mongoose.Schema(
     priceInr: {
       type: Number,
       required: true,
-      default: 1,
+      //default: 1,
       // default: 99
     },
     fileName: { type: String, required: true },

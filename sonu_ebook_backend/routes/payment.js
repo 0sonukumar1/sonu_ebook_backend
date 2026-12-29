@@ -49,13 +49,16 @@ router.post("/create-order", async (req, res) => {
     ) {
       return res.status(400).json({ message: "Valid email is required." });
     }
-
+    const DEFAULT_PRICES_INR = {
+      age_3_6: 1,
+      age_7_10: 2,
+    };
     const book = await Book.findOne({ bookKey }).lean();
     // टेस्टिंग में ज़रूरत हो तो Book collection में priceInr चेक करें
     const amountInr =
       book && typeof book.priceInr === "number" && book.priceInr > 0
         ? book.priceInr
-        : 1;
+        : DEFAULT_PRICES_INR[bookKey];
 
     const razorpay = getRazorpayClient();
     const normalizedEmail = customerEmail.trim().toLowerCase();

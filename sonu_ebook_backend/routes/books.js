@@ -17,7 +17,7 @@ const DEFAULT_BOOKS = [
     title: "सोनू ईबुक — 7–10 साल",
     ageRangeLabel: "7–10 साल",
     // priceInr: 99,
-    priceInr: 1,
+    priceInr: 2,
     fileName: "age_7_10.pdf",
   },
 ];
